@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Classificador de XML</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>📊 Classificador de Notas XML</h1>
+
+    <input
+      type="file"
+      id="xmlFiles"
+      accept=".xml"
+      multiple
+      style="display: none;"
+    />
+
+    <button onclick="importarXML()">📂 Importar XML</button>
+    <button onclick="processar()">⚙️ Processar XML</button>
+    <button onclick="exportar()">📊 Exportar Excel</button>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nota</th>
+          <th>Fornecedor</th>
+          <th>Produto</th>
+          <th>Valor</th>
+          <th>Categoria</th>
+        </tr>
+      </thead>
+      <tbody id="table"></tbody>
+    </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
