@@ -23,7 +23,6 @@ O sistema extrai produtos, valores e fornecedores, classifica automaticamente os
 
 xml-classificador/
 │
-├── backend/
 │ ├── src/
 │ │ ├── services/
 │ │ │ ├── processXML.js
@@ -63,8 +62,8 @@ xml-classificador/
 ### 1. Clone o repositório
 
 ```bash
-git clone https://github.com/seu-usuario/xml-classificador.git
-cd xml-classificador
+git clone https://github.com/seu-usuario/classificadorXML.git
+cd classificadorXML
 2. Instalar dependências do backend
 cd backend
 npm install
